@@ -1,0 +1,21 @@
+# Core dependencies
+torch
+torchvision
+transformers
+Pillow
+
+# API Framework
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+
+# Utilities
+numpy
+opencv-python
+requests
+python-dotenv
+pydantic
+pydantic-settings
